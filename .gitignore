@@ -1,0 +1,32 @@
+# ===== 敏感配置 =====
+# 含真实代理订阅地址/密钥，绝不提交；模板见 proxy_config.example.py
+proxy_config.py
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ===== 构建产物 =====
+build/
+dist/
+
+# 生成的图标资源（由 create_icon.py 自动生成）
+app.ico
+app_256.png
+
+# ===== Mihomo 内核与 Geo 数据 =====
+# 由 scripts/ensure_mihomo.py 打包前自动下载，体积大且可再生
+bin/*.exe
+bin/geodata/
+
+# ===== 与项目无关的本地资料 =====
+docs/
+
+# ===== IDE / 系统 =====
+.idea/
+.vscode/
+*.log
+Thumbs.db

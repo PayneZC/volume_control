@@ -1,0 +1,7 @@
+PySide6
+pycaw
+comtypes
+pyyaml
+pyinstaller
+pillow
+certifi
